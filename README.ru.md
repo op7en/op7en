@@ -19,6 +19,7 @@
 
 ## Проекты
 
+- [Kwork Project Monitor](https://github.com/op7en/kwork-project-monitor-public) — читает рассылки Kwork через Gmail API, фильтрует проекты и отправляет уведомления в Telegram. SQLite предотвращает повторные уведомления.
 - [Job Tracker](https://github.com/op7en/job-tracker) — личное fullstack-приложение с Kanban-доской, историей действий, авторизацией и PostgreSQL.
 - [Movie Watchlist](https://github.com/op7en/watchlist) — личное fullstack-приложение для поиска фильмов и формирования персональных списков с использованием TMDB API и MongoDB.
 - [FSP Platform](https://github.com/ssavantonoff/fsp-platform) — командный MVP хакатона (frontend на Next.js, backend на Python/FastAPI); мой вклад в бэкенд: приглашения кандидатов, логика подбора и улучшения согласованности данных. Публичное демо больше недоступно.

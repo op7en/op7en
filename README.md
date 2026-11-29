@@ -19,6 +19,7 @@ I use OpenAI Codex, Claude Code and MCP tools for codebase analysis, implementat
 
 ## Selected projects
 
+- [Kwork Project Monitor](https://github.com/op7en/kwork-project-monitor-public) — monitors Kwork email digests via the Gmail API, filters projects, and sends Telegram notifications. SQLite prevents duplicate alerts.
 - [Job Tracker](https://github.com/op7en/job-tracker) — personal full-stack application with a Kanban board, activity history, authentication and PostgreSQL.
 - [Movie Watchlist](https://github.com/op7en/watchlist) — personal full-stack application for movie discovery and personal watchlists using the TMDB API and MongoDB.
 - [FSP Platform](https://github.com/ssavantonoff/fsp-platform) — team hackathon MVP (Next.js frontend, Python/FastAPI backend); my backend contributions included candidate invitations, matching logic and data consistency improvements. The hosted demo is no longer available.
