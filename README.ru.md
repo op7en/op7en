@@ -2,28 +2,34 @@
 
 [English version](README.md)
 
-Разработчик ПО. Основные направления — fullstack-веб-приложения, API-интеграции и автоматизация.
+Разработчик ПО. Основные направления — fullstack-веб-приложения, API-интеграции, автоматизация и инструменты на базе ИИ.
 
-С июля по сентябрь 2026 года работал над существующими коммерческими веб-приложениями под NDA: дорабатывал интерфейсы и функциональность, разбирался с ошибками, тестировал изменения и доставлял их через существующие пайплайны GitLab CI.
+Создаю ПО для реальных задач: от локального анализа медиа до автоматизированного мониторинга фриланс-заказов.
 
-Использую OpenAI Codex, Claude Code и MCP-инструменты для анализа кодовой базы, реализации задач и тестирования. Проверяю изменения и результат перед сдачей. Также применял собственную MCP-интеграцию для автоматизации создания задач в трекере.
+С июля по сентябрь 2026 года работал над коммерческими веб-приложениями под NDA: реализовывал функциональность, исправлял ошибки, тестировал изменения и доставлял их через существующие пайплайны GitLab CI.
 
-## Основной стек
+Открыт к фриланс-заказам и предложениям о работе в разработке ПО.
 
-- **Языки:** TypeScript, JavaScript, SQL
+## Основные проекты
+
+- [Local Video MCP](https://github.com/op7en/local-video-mcp) — MCP-сервер с открытым исходным кодом на Python для анализа видео, аудио и локальной транскрипции речи. 21 MCP-инструмент, фоновые задачи, управление состоянием через SQLite, документированные ограничения безопасности и 204 успешно пройденных автоматизированных теста на Windows. [Релиз v0.1.0 под лицензией MIT](https://github.com/op7en/local-video-mcp/releases/tag/v0.1.0).
+- [Kwork Project Monitor](https://github.com/op7en/kwork-project-monitor-public) — личный Telegram-бот для мониторинга рассылок Kwork через Gmail API с доступом только на чтение, фильтрации проектов и предотвращения повторных уведомлений с помощью SQLite. Развёрнут в Docker на Linux VPS.
+- [FSP Platform](https://github.com/ssavantonoff/fsp-platform) — командный MVP хакатона на Next.js и FastAPI. Мой вклад в бэкенд: приглашения кандидатов, логика подбора и улучшение согласованности данных.
+- [Finny](https://github.com/ssavantonoff/finny) — командная образовательная мобильная игра на Flutter. Мой вклад: мини-игры, интерфейсные функции, тесты и подготовка Android-релиза.
+- [Job Tracker](https://github.com/op7en/job-tracker) — fullstack-приложение для управления откликами на вакансии с Kanban-доской, авторизацией, аналитикой и историей действий. React, TypeScript, Express и PostgreSQL.
+
+Дополнительный проект: [Movie Watchlist](https://github.com/op7en/watchlist) — fullstack-приложение для поиска фильмов и формирования персональных списков с использованием TMDB API и MongoDB.
+
+## Технические навыки
+
+- **Языки:** TypeScript, JavaScript, Python, SQL
 - **Frontend:** React, Vite, TanStack Query, Redux Toolkit, HTML, CSS
-- **Backend:** Node.js, Express, REST API, Telegram Bot API
+- **Backend:** Node.js, Express, REST API; FastAPI (опыт в командном проекте)
 - **Базы данных:** PostgreSQL, SQLite, MongoDB
-- **Инструменты:** Git, GitHub, GitLab CI, Docker, Linux, Codex, Claude Code, MCP
-- **Опыт в командных проектах:** Python/FastAPI (FSP Platform), Flutter/Dart (Finny)
+- **ИИ и автоматизация:** MCP, FFmpeg, Whisper, Gmail API, Telegram Bot API
+- **Инструменты разработки:** Git, GitHub Actions, GitLab CI, Docker, Linux
 
-## Проекты
-
-- [Kwork Project Monitor](https://github.com/op7en/kwork-project-monitor-public) — читает рассылки Kwork через Gmail API, фильтрует проекты и отправляет уведомления в Telegram. SQLite предотвращает повторные уведомления.
-- [Job Tracker](https://github.com/op7en/job-tracker) — личное fullstack-приложение с Kanban-доской, историей действий, авторизацией и PostgreSQL.
-- [Movie Watchlist](https://github.com/op7en/watchlist) — личное fullstack-приложение для поиска фильмов и формирования персональных списков с использованием TMDB API и MongoDB.
-- [FSP Platform](https://github.com/ssavantonoff/fsp-platform) — командный MVP хакатона (frontend на Next.js, backend на Python/FastAPI); мой вклад в бэкенд: приглашения кандидатов, логика подбора и улучшения согласованности данных. Публичное демо больше недоступно.
-- [Finny](https://github.com/ssavantonoff/finny) — командная образовательная игра на Flutter; мой вклад: мини-игры, интерфейсные функции, тесты и подготовка Android-релиза.
+Использую инструменты разработки с ИИ, включая OpenAI Codex и Claude Code, совместно с ревью кода, автоматизированным тестированием и отладкой. Проверяю результат перед сдачей.
 
 ## Хакатоны
 
@@ -32,4 +38,4 @@
 
 ## Контакты
 
-[Telegram](https://t.me/vicks1s) · [Email](mailto:perevalovoleg77@gmail.com) · [LinkedIn](https://www.linkedin.com/in/op7en/) · [GitHub](https://github.com/op7en)
+[Telegram](https://t.me/vicks1s) · [Email](mailto:perevalovoleg77@gmail.com) · [LinkedIn](https://www.linkedin.com/in/op7en/)
